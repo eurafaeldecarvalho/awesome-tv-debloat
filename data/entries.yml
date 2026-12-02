@@ -108,6 +108,34 @@ platforms:
     caveat_source: https://github.com/AdguardTeam/AdGuardHome/blob/master/README.md
 
 entries:
+  - id: attunetv
+    name: AttuneTV
+    author: thellis954
+    repo: thellis954/attunetv
+    branch: main
+    url: null
+    platforms: [fire-tv]
+    kinds: [clean-launcher]
+    root: "no"
+    reversible: "yes"
+    undo: "Switch off Redirect Home button in AttuneTV Settings to restore Amazon Home."
+    pc_needed: "yes"
+    stars: 0
+    last_commit: "2026-12-02"
+    license: unknown
+    archived: false
+    note: "An ad-free Fire TV home screen with a customizable favorites dock. Ads inside streaming apps are unaffected."
+    sources:
+      kinds: https://github.com/thellis954/attunetv#less-clutter-more-cinema
+      root: https://github.com/thellis954/attunetv/blob/main/docs/install.md
+      reversible: https://github.com/thellis954/attunetv/blob/main/docs/install.md#go-back-or-uninstall
+      undo: https://github.com/thellis954/attunetv/blob/main/docs/install.md#go-back-or-uninstall
+      pc_needed: https://github.com/thellis954/attunetv/blob/main/docs/install.md#before-you-start
+      platforms: https://github.com/thellis954/attunetv/blob/main/docs/install.md
+      stars: https://api.github.com/repos/thellis954/attunetv
+      last_commit: https://github.com/thellis954/attunetv/commits/main
+      license: https://github.com/thellis954/attunetv#build-the-next-version-with-us
+
   - id: tellyscope
     name: Tellyscope
     author: man15h
